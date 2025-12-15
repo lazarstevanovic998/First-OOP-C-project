@@ -1,0 +1,8 @@
+﻿  Field.cpp
+  FieldForest.cpp
+  FieldRoad.cpp
+  main.cpp
+  Map.cpp
+  Generating Code...
+C:\Git\my projects\Object-oriented programming C++ 3 Project 1\Task1\Project1\FieldRoad.cpp(15): warning C4715: 'FieldRoad::label': not all control paths return a value
+  Project1.vcxproj -> C:\Git\my projects\Object-oriented programming C++ 3 Project 1\Task1\x64\Debug\Project1.exe
