@@ -1,23 +1,23 @@
-🧱 Object-Oriented Programming in C++ — 3 Mini-Projects (Visual Studio 2022)
+**Object-Oriented Programming in C++ — 3 Mini-Projects (Visual Studio 2022)**
 
 [C++ / MSVC] [Visual Studio 2022] [OOP] [Inheritance] [Polymorphism] [Operator Overloading] 
 
 A collection of three OOP-focused C++ assignments (Task1–Task3), built as separate Visual Studio solutions.
 Each task is designed to practice clean class design, inheritance + virtual methods, deep copying / cloning, and safe resource handling.
 
-✨ What’s inside
+**What’s inside**
 
-✅ 3 standalone C++ projects (Task1, Task2, Task3)
+ 3 standalone C++ projects (Task1, Task2, Task3)
 
-✅ Inheritance & polymorphism (virtual methods, dynamic binding)
+ Inheritance & polymorphism (virtual methods, dynamic binding)
 
-✅ Operator overloading used for expressive APIs
+ Operator overloading used for expressive APIs
 
-✅ Deep copy / clone patterns where object ownership matters
+ Deep copy / clone patterns where object ownership matters
 
-✅ Custom data structures (linked list for notifications)
+ Custom data structures (linked list for notifications)
 
-✅ Works in Visual Studio 2022 via .sln + Local Windows Debugger
+ Works in Visual Studio 2022 via .sln + Local Windows Debugger
 
 .
 ├── Task1/
@@ -34,9 +34,9 @@ Each task is designed to practice clean class design, inheritance + virtual meth
 │   └── text_of_the_task3.pdf  
 
 
-📌 The task statements are provided inside each task folder as .pdf.
+**The task statements are provided inside each task folder as .pdf.**
 
-🚀 How to run (Visual Studio 2022)
+**How to run (Visual Studio 2022)
 
 Install Visual Studio 2022 + workload: Desktop development with C++
 
@@ -57,11 +57,11 @@ Click Local Windows Debugger
 Output appears in the Debug Console
 
 
-🧩 Task 1 — Terrain Map with Polymorphic Fields
+**Task 1 — Terrain Map with Polymorphic Fields**
 
 [Polymorphism] [Virtual clone()] [Operator overloading] [Deep copy]
 
-🧠 Idea
+**Idea**
 
 Task 1 models a 2D map composed of different field types, where each field has a concept of impassability and a printable label.
 The map owns a grid of pointers to the base class (Field) while storing derived objects like:
@@ -72,7 +72,7 @@ Forest Field (S) — includes a density parameter
 
 Road Field (Z / K) — includes road material like stone or dirt
 
-🔧 What the code demonstrates
+**What the code demonstrates**
 
 Inheritance + virtual functions (label(), clone(), etc.)
 
@@ -86,13 +86,15 @@ m += value and m -= value (adjust impassability across the map)
 
 Printable output using operator<<
 
-🧪 Results (console output)
+**Results (console output)**
 
-🔔 Task 2 — Notification System (Users, Posts, Lists)
+
+
+**Task 2 — Notification System (Users, Posts, Lists)**
 
 [Custom linked list] [Ownership] [Clone] [Operator overloading]
 
-🧠 Idea
+**Idea**
 
 Task 2 implements a small notification engine:
 
@@ -102,7 +104,7 @@ Notifications are stored in a custom list
 
 The system tracks read/unread state and supports printing & querying
 
-🧱 Core components (from code)
+**Core components (from code)**
 
 Notification (base class)
 
@@ -136,14 +138,14 @@ list() → print unread
 
 list[id] → get unread notification by id
 
-🧪 Results (console output)
+**Results (console output)**
 
 
-🃏 Task 3 — Card Game Model (Players, Decks, Wizards & Fighters)
+**Task 3 — Card Game Model (Players, Decks, Wizards & Fighters)**
 
 [Class hierarchies] [Static IDs] [Game logic] [Collections]
 
-🧠 Idea
+**Idea**
 
 Task 3 models a simplified card game with:
 
@@ -163,7 +165,7 @@ graveyard
 
 life points
 
-🧱 Core components (from code)
+**Core components (from code)**
 
 Card (base class)
 
@@ -185,16 +187,16 @@ Player
 
 Draw/play/activate cards, update life, move cards between zones
 
-🧪 Results (console output)
+**Results (console output)**
 
-📊 Quick comparison (what each task “proves”)
+**Quick comparison (what each task “proves”)**
 Task	Topic	Main OOP focus	“Signature” feature
 1	Terrain map	Polymorphism + cloning	Map owns Field* + derived fields
 2	Notifications	Ownership + custom container	Linked list + unread/read operators
 3	Card game	Class hierarchy + game state	Player zones + activation logic
 
 
-🛠️ Tech stack
+**Tech stack**
 
 Language: C++ (MSVC toolchain)
 
@@ -204,7 +206,7 @@ Paradigms: OOP, inheritance, polymorphism, RAII-style ownership
 
 I/O: Console output (debug console)
 
-🎯 Skills demonstrated 
+**Skills demonstrated** 
 
 Object-oriented design (clean responsibilities, extensible base classes)
 
